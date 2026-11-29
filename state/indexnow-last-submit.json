@@ -1,20 +1,13 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-29",
   "status": 200,
   "urls": [
     "https://krillionanswers.wiki/",
-    "https://krillionanswers.wiki/about",
     "https://krillionanswers.wiki/answers",
-    "https://krillionanswers.wiki/answers/2026-11-26",
-    "https://krillionanswers.wiki/answers/2026-11-27",
+    "https://krillionanswers.wiki/answers/2026-11-28",
     "https://krillionanswers.wiki/answers/archive",
-    "https://krillionanswers.wiki/answers/best-picture-directors-1927-1938",
-    "https://krillionanswers.wiki/answers/world-cup-2018-group-e",
     "https://krillionanswers.wiki/hints",
-    "https://krillionanswers.wiki/how-to-play",
-    "https://krillionanswers.wiki/rare-answers",
-    "https://krillionanswers.wiki/scoring",
-    "https://krillionanswers.wiki/strategy"
+    "https://krillionanswers.wiki/rare-answers"
   ],
   "acceptedForProcessing": true
 }
