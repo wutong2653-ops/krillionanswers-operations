@@ -1,36 +1,36 @@
 {
-  "fetchedAt": "2026-11-28T14:15:04.454276Z",
-  "date": "2026-11-28",
-  "dayNumber": 136,
-  "resetsAt": "2026-11-29T05:00:00.000Z",
+  "fetchedAt": "2026-11-29T14:16:59.986960Z",
+  "date": "2026-11-29",
+  "dayNumber": 137,
+  "resetsAt": "2026-11-30T05:00:00.000Z",
   "prompts": [
     {
       "id": "p1",
-      "text": "Name a green fruit or vegetable"
+      "text": "Name a living reptile"
     },
     {
       "id": "p2",
-      "text": "Name a city in South America, Central America, Mexico, or the Caribbean (towns count too)"
+      "text": "Name a series with at least three movies (1000+ imdb votes)"
     },
     {
       "id": "p3",
-      "text": "Name a musician who has passed away and still has at least 1 million monthly listeners on Spotify"
+      "text": "Name something from the human body that a living person can donate to another person"
     },
     {
       "id": "p4",
-      "text": "Name a player who won a league title in the NBA, Premier League, La Liga, AFL, or IPL (women’s equivalents count too)"
+      "text": "Name a clothing retailer with stores in more than one country"
     },
     {
       "id": "p5",
-      "text": "Name a first-person shooter game"
+      "text": "Name a body of water that touches at least two countries"
     },
     {
       "id": "p6",
-      "text": "Name a protagonist from a book that sold at least 500,000 copies (no manga)"
+      "text": "Name a device a smartphone can do the job of"
     },
     {
       "id": "p7",
-      "text": "Name a term from astrology"
+      "text": "Name a person who has appeared on a banknote or coin issued for everyday use"
     }
   ],
   "sourceUrl": "https://krillion.io/api/today"
