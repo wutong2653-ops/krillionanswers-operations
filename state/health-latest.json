@@ -1,30 +1,31 @@
 {
-  "date": "2026-11-29",
-  "checkedAt": "2026-11-29T08:24:52.650244+00:00",
+  "date": "2026-11-30",
+  "checkedAt": "2026-11-30T09:34:41.360878+00:00",
   "urls": {
-    "https://krillionanswers.wiki/": "2026-11-29",
+    "https://krillionanswers.wiki/": "2026-11-30",
     "https://krillionanswers.wiki/about": "2026-11-27",
-    "https://krillionanswers.wiki/answers": "2026-11-29",
+    "https://krillionanswers.wiki/answers": "2026-11-30",
     "https://krillionanswers.wiki/answers/2026-11-26": "2026-11-27",
     "https://krillionanswers.wiki/answers/2026-11-27": "2026-11-27",
     "https://krillionanswers.wiki/answers/2026-11-28": "2026-11-29",
-    "https://krillionanswers.wiki/answers/archive": "2026-11-29",
+    "https://krillionanswers.wiki/answers/2026-11-29": "2026-11-30",
+    "https://krillionanswers.wiki/answers/archive": "2026-11-30",
     "https://krillionanswers.wiki/answers/best-picture-directors-1927-1938": "2026-11-27",
     "https://krillionanswers.wiki/answers/elements-symbol-starting-with-h": "2026-11-24",
     "https://krillionanswers.wiki/answers/world-cup-2018-group-e": "2026-11-27",
-    "https://krillionanswers.wiki/hints": "2026-11-29",
+    "https://krillionanswers.wiki/hints": "2026-11-30",
     "https://krillionanswers.wiki/how-to-play": "2026-11-27",
     "https://krillionanswers.wiki/privacy": "2026-11-24",
-    "https://krillionanswers.wiki/rare-answers": "2026-11-29",
+    "https://krillionanswers.wiki/rare-answers": "2026-11-30",
     "https://krillionanswers.wiki/scoring": "2026-11-27",
     "https://krillionanswers.wiki/strategy": "2026-11-27"
   },
-  "total": 16,
+  "total": 17,
   "statusDistribution": {
-    "200": 16
+    "200": 17
   },
   "added": [
-    "https://krillionanswers.wiki/answers/2026-11-28"
+    "https://krillionanswers.wiki/answers/2026-11-29"
   ],
   "removed": [],
   "pages": [
@@ -84,6 +85,16 @@
       "title": "Krillion Dive #136 Answers: 28 November 2026",
       "canonical": [
         "https://krillionanswers.wiki/answers/2026-11-28"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-11-29",
+      "status": 200,
+      "title": "Krillion Dive #137 Answers: 29 November 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-11-29"
       ],
       "noindex": false,
       "errors": []
