@@ -1,36 +1,36 @@
 {
-  "fetchedAt": "2026-11-29T14:16:59.986960Z",
-  "date": "2026-11-29",
-  "dayNumber": 137,
-  "resetsAt": "2026-11-30T05:00:00.000Z",
+  "fetchedAt": "2026-11-30T16:57:35.693262Z",
+  "date": "2026-11-30",
+  "dayNumber": 138,
+  "resetsAt": "2026-12-01T05:00:00.000Z",
   "prompts": [
     {
       "id": "p1",
-      "text": "Name a living reptile"
+      "text": "Name a country ending in -ia"
     },
     {
       "id": "p2",
-      "text": "Name a series with at least three movies (1000+ imdb votes)"
+      "text": "Name a bone or joint in the human body"
     },
     {
       "id": "p3",
-      "text": "Name something from the human body that a living person can donate to another person"
+      "text": "Name something used to do laundry"
     },
     {
       "id": "p4",
-      "text": "Name a clothing retailer with stores in more than one country"
+      "text": "Name a supply or product meant for pets"
     },
     {
       "id": "p5",
-      "text": "Name a body of water that touches at least two countries"
+      "text": "Name a surgery or procedure people get for cosmetic reasons"
     },
     {
       "id": "p6",
-      "text": "Name a device a smartphone can do the job of"
+      "text": "Name a part of a musical instrument"
     },
     {
       "id": "p7",
-      "text": "Name a person who has appeared on a banknote or coin issued for everyday use"
+      "text": "Name something a weather forecast predicts"
     }
   ],
   "sourceUrl": "https://krillion.io/api/today"
