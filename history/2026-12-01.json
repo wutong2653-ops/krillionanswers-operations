@@ -1,0 +1,37 @@
+{
+  "fetchedAt": "2026-12-01T23:54:59.064643Z",
+  "date": "2026-12-01",
+  "dayNumber": 139,
+  "resetsAt": "2026-12-02T05:00:00.000Z",
+  "prompts": [
+    {
+      "id": "p1",
+      "text": "Name a move or pose in gymnastics, ballet, or yoga"
+    },
+    {
+      "id": "p2",
+      "text": "Name a way to say thank you in any language (phrases over 2 words don't count)"
+    },
+    {
+      "id": "p3",
+      "text": "Name a movie where the main character is a teenager"
+    },
+    {
+      "id": "p4",
+      "text": "Name a city or town with more people than its country’s capital"
+    },
+    {
+      "id": "p5",
+      "text": "Name a way to preserve food"
+    },
+    {
+      "id": "p6",
+      "text": "Name a title for the head of a city, region, or country (like president)"
+    },
+    {
+      "id": "p7",
+      "text": "Name a holiday that falls on a different date depending on the year"
+    }
+  ],
+  "sourceUrl": "https://krillion.io/api/today"
+}

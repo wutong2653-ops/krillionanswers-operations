@@ -1,36 +1,36 @@
 {
-  "fetchedAt": "2026-11-30T16:57:35.693262Z",
-  "date": "2026-11-30",
-  "dayNumber": 138,
-  "resetsAt": "2026-12-01T05:00:00.000Z",
+  "fetchedAt": "2026-12-01T23:54:59.064643Z",
+  "date": "2026-12-01",
+  "dayNumber": 139,
+  "resetsAt": "2026-12-02T05:00:00.000Z",
   "prompts": [
     {
       "id": "p1",
-      "text": "Name a country ending in -ia"
+      "text": "Name a move or pose in gymnastics, ballet, or yoga"
     },
     {
       "id": "p2",
-      "text": "Name a bone or joint in the human body"
+      "text": "Name a way to say thank you in any language (phrases over 2 words don't count)"
     },
     {
       "id": "p3",
-      "text": "Name something used to do laundry"
+      "text": "Name a movie where the main character is a teenager"
     },
     {
       "id": "p4",
-      "text": "Name a supply or product meant for pets"
+      "text": "Name a city or town with more people than its country’s capital"
     },
     {
       "id": "p5",
-      "text": "Name a surgery or procedure people get for cosmetic reasons"
+      "text": "Name a way to preserve food"
     },
     {
       "id": "p6",
-      "text": "Name a part of a musical instrument"
+      "text": "Name a title for the head of a city, region, or country (like president)"
     },
     {
       "id": "p7",
-      "text": "Name something a weather forecast predicts"
+      "text": "Name a holiday that falls on a different date depending on the year"
     }
   ],
   "sourceUrl": "https://krillion.io/api/today"
