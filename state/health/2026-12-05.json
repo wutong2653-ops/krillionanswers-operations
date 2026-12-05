@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-05",
+  "checkedAt": "2026-12-05T08:52:48.097531+00:00",
+  "urls": {
+    "https://krillionanswers.wiki/": "2026-12-04",
+    "https://krillionanswers.wiki/about": "2026-11-27",
+    "https://krillionanswers.wiki/answers": "2026-12-04",
+    "https://krillionanswers.wiki/answers/2026-11-26": "2026-11-27",
+    "https://krillionanswers.wiki/answers/2026-11-27": "2026-11-27",
+    "https://krillionanswers.wiki/answers/2026-11-28": "2026-11-29",
+    "https://krillionanswers.wiki/answers/2026-11-29": "2026-11-30",
+    "https://krillionanswers.wiki/answers/2026-11-30": "2026-12-01",
+    "https://krillionanswers.wiki/answers/2026-12-01": "2026-12-02",
+    "https://krillionanswers.wiki/answers/2026-12-02": "2026-12-03",
+    "https://krillionanswers.wiki/answers/2026-12-03": "2026-12-04",
+    "https://krillionanswers.wiki/answers/archive": "2026-12-04",
+    "https://krillionanswers.wiki/answers/best-picture-directors-1927-1938": "2026-11-27",
+    "https://krillionanswers.wiki/answers/elements-symbol-starting-with-h": "2026-11-24",
+    "https://krillionanswers.wiki/answers/world-cup-2018-group-e": "2026-11-27",
+    "https://krillionanswers.wiki/hints": "2026-12-04",
+    "https://krillionanswers.wiki/how-to-play": "2026-11-27",
+    "https://krillionanswers.wiki/privacy": "2026-11-24",
+    "https://krillionanswers.wiki/rare-answers": "2026-12-04",
+    "https://krillionanswers.wiki/scoring": "2026-11-27",
+    "https://krillionanswers.wiki/strategy": "2026-11-27"
+  },
+  "total": 21,
+  "statusDistribution": {
+    "200": 21
+  },
+  "added": [
+    "https://krillionanswers.wiki/answers/2026-12-03"
+  ],
+  "removed": [],
+  "pages": [
+    {
+      "url": "https://krillionanswers.wiki/",
+      "status": 200,
+      "title": "Krillion Answers Today: Prompts, Answers and Hints",
+      "canonical": [
+        "https://krillionanswers.wiki/"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/about",
+      "status": 200,
+      "title": "About This Krillion Answers Guide",
+      "canonical": [
+        "https://krillionanswers.wiki/about"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers",
+      "status": 200,
+      "title": "Krillion Answers Today: All Seven Prompts, Answered",
+      "canonical": [
+        "https://krillionanswers.wiki/answers"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-11-26",
+      "status": 200,
+      "title": "Krillion Dive #134 Answers: 26 November 2026 Prompts",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-11-26"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-11-27",
+      "status": 200,
+      "title": "Krillion Dive #135 Answers: 27 November 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-11-27"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-11-28",
+      "status": 200,
+      "title": "Krillion Dive #136 Answers: 28 November 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-11-28"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-11-29",
+      "status": 200,
+      "title": "Krillion Dive #137 Answers: 29 November 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-11-29"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-11-30",
+      "status": 200,
+      "title": "Krillion Dive #138 Answers: 30 November 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-11-30"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-12-01",
+      "status": 200,
+      "title": "Krillion Dive #139 Answers: 1 December 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-12-01"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-12-02",
+      "status": 200,
+      "title": "Krillion Dive #140 Answers: 2 December 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-12-02"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-12-03",
+      "status": 200,
+      "title": "Krillion Dive #141 Answers: 3 December 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-12-03"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/archive",
+      "status": 200,
+      "title": "Krillion Answers Archive: Every Dive, Prompt by Prompt",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/archive"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/best-picture-directors-1927-1938",
+      "status": 200,
+      "title": "Krillion Answers: Best Picture Directors 1927-1938",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/best-picture-directors-1927-1938"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/elements-symbol-starting-with-h",
+      "status": 200,
+      "title": "Krillion Answers: Chemical Elements Starting With H",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/elements-symbol-starting-with-h"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/world-cup-2018-group-e",
+      "status": 200,
+      "title": "Krillion Answers: Every Team in 2018 World Cup Group E",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/world-cup-2018-group-e"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/hints",
+      "status": 200,
+      "title": "Krillion Hints Today: Spoiler-Free Clues for Every Prompt",
+      "canonical": [
+        "https://krillionanswers.wiki/hints"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/how-to-play",
+      "status": 200,
+      "title": "How to Play Krillion: 7 Prompts, 25 Seconds Each",
+      "canonical": [
+        "https://krillionanswers.wiki/how-to-play"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/privacy",
+      "status": 200,
+      "title": "Privacy Policy | Krillion Answers",
+      "canonical": [
+        "https://krillionanswers.wiki/privacy"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/rare-answers",
+      "status": 200,
+      "title": "Krillion Rare Answers: What Counts as Uncommon",
+      "canonical": [
+        "https://krillionanswers.wiki/rare-answers"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/scoring",
+      "status": 200,
+      "title": "Krillion Scoring and Depth: 1 Point = 10 Metres",
+      "canonical": [
+        "https://krillionanswers.wiki/scoring"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/strategy",
+      "status": 200,
+      "title": "Krillion Strategy: The 25-Second Answer Routine",
+      "canonical": [
+        "https://krillionanswers.wiki/strategy"
+      ],
+      "noindex": false,
+      "errors": []
+    }
+  ],
+  "errors": []
+}
