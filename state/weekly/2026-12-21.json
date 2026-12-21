@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "baselineDate": "2026-12-14",
+  "partialWeek": false,
+  "total": 36,
+  "statusDistribution": {
+    "200": 36
+  },
+  "added": [
+    "https://krillionanswers.wiki/answers/2026-12-14",
+    "https://krillionanswers.wiki/answers/2026-12-15",
+    "https://krillionanswers.wiki/answers/2026-12-16",
+    "https://krillionanswers.wiki/answers/2026-12-17",
+    "https://krillionanswers.wiki/answers/2026-12-18",
+    "https://krillionanswers.wiki/answers/2026-12-19"
+  ],
+  "removed": []
+}
