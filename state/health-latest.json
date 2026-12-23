@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
-  "checkedAt": "2026-12-22T07:23:23.828108+00:00",
+  "date": "2026-12-23",
+  "checkedAt": "2026-12-23T06:57:10.275348+00:00",
   "urls": {
-    "https://krillionanswers.wiki/": "2026-12-19",
+    "https://krillionanswers.wiki/": "2026-12-23",
     "https://krillionanswers.wiki/about": "2026-11-27",
-    "https://krillionanswers.wiki/answers": "2026-12-19",
+    "https://krillionanswers.wiki/answers": "2026-12-23",
     "https://krillionanswers.wiki/answers/2026-11-26": "2026-11-27",
     "https://krillionanswers.wiki/answers/2026-11-27": "2026-11-27",
     "https://krillionanswers.wiki/answers/2026-11-28": "2026-11-29",
@@ -28,22 +28,29 @@
     "https://krillionanswers.wiki/answers/2026-12-17": "2026-12-17",
     "https://krillionanswers.wiki/answers/2026-12-18": "2026-12-18",
     "https://krillionanswers.wiki/answers/2026-12-19": "2026-12-19",
-    "https://krillionanswers.wiki/answers/archive": "2026-12-19",
+    "https://krillionanswers.wiki/answers/2026-12-20": "2026-12-23",
+    "https://krillionanswers.wiki/answers/2026-12-21": "2026-12-23",
+    "https://krillionanswers.wiki/answers/2026-12-22": "2026-12-23",
+    "https://krillionanswers.wiki/answers/archive": "2026-12-23",
     "https://krillionanswers.wiki/answers/best-picture-directors-1927-1938": "2026-11-27",
     "https://krillionanswers.wiki/answers/elements-symbol-starting-with-h": "2026-11-24",
     "https://krillionanswers.wiki/answers/world-cup-2018-group-e": "2026-11-27",
-    "https://krillionanswers.wiki/hints": "2026-12-19",
+    "https://krillionanswers.wiki/hints": "2026-12-23",
     "https://krillionanswers.wiki/how-to-play": "2026-11-27",
     "https://krillionanswers.wiki/privacy": "2026-11-24",
-    "https://krillionanswers.wiki/rare-answers": "2026-12-19",
+    "https://krillionanswers.wiki/rare-answers": "2026-12-23",
     "https://krillionanswers.wiki/scoring": "2026-11-27",
     "https://krillionanswers.wiki/strategy": "2026-11-27"
   },
-  "total": 36,
+  "total": 39,
   "statusDistribution": {
-    "200": 36
+    "200": 39
   },
-  "added": [],
+  "added": [
+    "https://krillionanswers.wiki/answers/2026-12-20",
+    "https://krillionanswers.wiki/answers/2026-12-21",
+    "https://krillionanswers.wiki/answers/2026-12-22"
+  ],
   "removed": [],
   "pages": [
     {
@@ -302,6 +309,36 @@
       "title": "Krillion Dive #157 Answers: 19 December 2026",
       "canonical": [
         "https://krillionanswers.wiki/answers/2026-12-19"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-12-20",
+      "status": 200,
+      "title": "Krillion Dive #158 Answers: 20 December 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-12-20"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-12-21",
+      "status": 200,
+      "title": "Krillion Dive #159 Answers: 21 December 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-12-21"
+      ],
+      "noindex": false,
+      "errors": []
+    },
+    {
+      "url": "https://krillionanswers.wiki/answers/2026-12-22",
+      "status": 200,
+      "title": "Krillion Dive #160 Answers: 22 December 2026",
+      "canonical": [
+        "https://krillionanswers.wiki/answers/2026-12-22"
       ],
       "noindex": false,
       "errors": []
