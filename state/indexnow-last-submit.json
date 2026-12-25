@@ -1,9 +1,13 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "status": 200,
   "urls": [
-    "https://krillionanswers.wiki/answers/2026-12-23",
-    "https://krillionanswers.wiki/how-to-play"
+    "https://krillionanswers.wiki/",
+    "https://krillionanswers.wiki/answers",
+    "https://krillionanswers.wiki/answers/2026-12-24",
+    "https://krillionanswers.wiki/answers/archive",
+    "https://krillionanswers.wiki/hints",
+    "https://krillionanswers.wiki/rare-answers"
   ],
   "acceptedForProcessing": true
 }
