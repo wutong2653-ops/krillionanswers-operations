@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "checkedAt": "2026-12-29T07:56:35.481116+00:00",
+  "date": "2026-12-30",
+  "checkedAt": "2026-12-30T07:43:05.899830+00:00",
   "urls": {
     "https://krillionanswers.wiki/": "2026-12-29",
     "https://krillionanswers.wiki/about": "2026-11-27",
@@ -53,9 +53,7 @@
   "statusDistribution": {
     "200": 46
   },
-  "added": [
-    "https://krillionanswers.wiki/answers/2026-12-29"
-  ],
+  "added": [],
   "removed": [],
   "pages": [
     {
